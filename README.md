@@ -1,189 +1,149 @@
-# Ahmad Maqsood
-
 <div align="center">
+  <!-- Note: The header banner and typing animation below use third-party SVG services (capsule-render and readme-typing-svg) with plain-text alt fallbacks. -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&amp;color=0:0d1117%2C55:0b2d2f%2C100:0f766e&amp;height=155&amp;section=header&amp;text=Ahmad%20Maqsood&amp;fontSize=40&amp;fontColor=f0fdfa&amp;fontAlignY=42&amp;desc=Software%20Engineering%20Student%20%7C%20Machine%20Learning%20and%20Computer%20Vision&amp;descAlignY=68&amp;descSize=14&amp;animation=fadeIn" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&amp;color=0:0f766e%2C100:14b8a6&amp;height=155&amp;section=header&amp;text=Ahmad%20Maqsood&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=42&amp;desc=Software%20Engineering%20Student%20%7C%20Machine%20Learning%20and%20Computer%20Vision&amp;descAlignY=68&amp;descSize=14&amp;animation=fadeIn" />
+    <img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:0f766e%2C100:14b8a6&amp;height=155&amp;section=header&amp;text=Ahmad%20Maqsood&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=42&amp;desc=Software%20Engineering%20Student%20%7C%20Machine%20Learning%20and%20Computer%20Vision&amp;descAlignY=68&amp;descSize=14&amp;animation=fadeIn" alt="Ahmad Maqsood: Software Engineering Student focusing on Machine Learning and Computer Vision" width="100%" />
+  </picture>
 
-### Software Engineering Student | Python Developer | Computer Vision Enthusiast
+  <br />
 
-Building practical software, exploring computer vision, and turning ideas into working products.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=28&amp;lines=Learning+deep+learning+with+PyTorch;Exploring+Computer+Vision;Prototyping+practical+open-source+apps+with+AI+workflows" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=28&amp;lines=Learning+deep+learning+with+PyTorch+on+CPU;Exploring+computer+vision+and+classical+ML+in+Python;Prototyping+practical+open-source+apps+with+AI+workflows" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=28&amp;lines=Learning+deep+learning+with+PyTorch+on+CPU;Exploring+computer+vision+and+classical+ML+in+Python;Prototyping+practical+open-source+apps+with+AI+workflows" alt="Learning deep learning with PyTorch on CPU, exploring computer vision and classical ML in Python" />
+  </picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmad--maqsood1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmad-maqsood1)
-[![Instagram](https://img.shields.io/badge/Instagram-ahmad__maqsood-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ahmad__maqsood)
-
+  <p>
+    <a href="https://www.linkedin.com/in/ahmad-maqsood2"><img src="https://img.shields.io/badge/LinkedIn-ahmad--maqsood2-0F766E?style=flat-square&amp;labelColor=161B22" alt="LinkedIn" /></a>
+    <a href="https://github.com/ahmad-maqsood?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="GitHub Repositories" /></a>
+    <a href="https://ahmad-maqsood.github.io/skerry-island/"><img src="https://img.shields.io/badge/Skerry-Website-0F766E?style=flat-square&amp;labelColor=161B22" alt="Skerry Website" /></a>
+    <a href="https://ahmad-maqsood.github.io/unitask/"><img src="https://img.shields.io/badge/UniTask-Website-0F766E?style=flat-square&amp;labelColor=161B22" alt="UniTask Website" /></a>
+  </p>
 </div>
 
----
+## About
 
-## About Me
+I am a BS Software Engineering student at the **University of Agriculture, Faisalabad (UAF)**, Pakistan.
+My main focus is machine learning, especially computer vision, and I am currently learning deep learning with PyTorch through structured courses.
+I write my ML and data code in Python using VS Code and JupyterLab.
+On the side, I also prototype and maintain practical open-source apps using AI-assisted (vibe-coded) workflows.
 
-I'm a Software Engineering student at the **University of Agriculture, Faisalabad**, interested in software development, artificial intelligence, and building technology that solves practical problems.
+## Featured Projects
 
-My primary interest in machine learning is **computer vision**. I'm particularly interested in image processing, image classification, visual recognition, and applying deep learning techniques to real-world problems.
-
-I enjoy **vibecoding and AI-assisted development**, using AI tools to explore ideas, experiment with solutions, and turn concepts into functional applications. I like the process of taking a problem, developing an idea, building a solution, and refining it through iteration.
-
-I primarily work with Python and enjoy learning through hands-on projects and experimentation.
-
-## Areas of Interest
-
-- **Computer Vision:** Image processing, image classification, and visual recognition.
-- **Machine Learning:** Exploring machine learning and deep learning techniques.
-- **Data Analysis:** Exploring datasets, extracting insights, and communicating findings.
-- **Vibecoding:** Using AI-assisted workflows to prototype ideas and develop problem-solving projects.
-
-## Technical Stack
-
-### Programming Language
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-</div>
-
-### Machine Learning & Computer Vision
-
-<div align="center">
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-</div>
-
-### Data Science & Analysis
-
-<div align="center">
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-</div>
-
----
-
-## Projects
-
-### Machine Learning & Data Science
-
-Projects focused on machine learning, data analysis, and practical applications of Python.
+### Machine Learning
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### PyTorch Pet Breed Classifier
-
-An image classification project using **PyTorch and transfer learning** to recognize 37 different pet breeds.
-
-Covers dataset preparation, model training, evaluation, and deployment through an interactive application.
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmad-maqsood/pytorch-pet-breed-classifier)
-[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://pytorch-pet-breed-classifier.streamlit.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### Pakistan Real Estate Price Predictor
-
-A machine learning project that analyzes Pakistani real estate listings and predicts property prices using regression techniques.
-
-Built with Python, Pandas, NumPy, Matplotlib, and scikit-learn.
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmad-maqsood/real-estate-price-predictor)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Classical ML Projects
-
-A collection of classical machine learning projects exploring different algorithms and workflows.
-
-- Data cleaning and preparation
-- Exploratory data analysis
-- Model training and prediction
-- Performance evaluation
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmad-maqsood/classical-ml-projects)
-
-</td>
-<td width="50%" valign="top">
-
-### Python Data Analysis Labs
-
-A collection of practical exercises and experiments focused on working with data using Python.
-
-- Data manipulation
-- Exploratory analysis
-- Data visualization
-- Practical Python workflows
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmad-maqsood/python-data-analysis-labs)
-
-</td>
-</tr>
+  <tr>
+    <td colspan="3" valign="top">
+      <strong><a href="https://github.com/ahmad-maqsood/pytorch-pet-breed-classifier">PyTorch Pet Breed Classifier</a></strong>
+      &nbsp;<img src="https://img.shields.io/badge/ResNet--50-90.77%25%20test%20acc-0F766E?style=flat-square&amp;labelColor=161B22" alt="ResNet-50 90.77% test accuracy" align="absmiddle" /><br /><br />
+      End-to-end transfer learning project comparing pretrained vision models on 37 cat and dog breeds from the Oxford-IIIT Pet Dataset, fine-tuned and deployed as an interactive web app.<br /><br />
+      <code>Python</code> <code>PyTorch</code> <code>torchvision</code> <code>TensorBoard</code> <code>Streamlit</code><br /><br />
+      <a href="https://github.com/ahmad-maqsood/pytorch-pet-breed-classifier">Repository</a> · <a href="https://pytorch-pet-breed-classifier.streamlit.app/">Live Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/ahmad-maqsood/real-estate-price-predictor">Real Estate Price Predictor</a></strong><br />
+      <sub>Learning in public</sub><br /><br />
+      Regression pipeline predicting Pakistani property prices across ~85k cleaned listings.<br /><br />
+      <code>scikit-learn</code> <code>Pandas</code> <code>NumPy</code>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/ahmad-maqsood/classical-ml-projects">Classical ML Projects</a></strong><br />
+      <sub>Learning in public</sub><br /><br />
+      End-to-end notebooks covering customer churn, hotel reservations, and stroke prediction.<br /><br />
+      <code>scikit-learn</code> <code>Matplotlib</code> <code>Seaborn</code>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/ahmad-maqsood/python-data-analysis-labs">Python Data Analysis Labs</a></strong><br />
+      <sub>Learning in public</sub><br /><br />
+      Structured exploratory data analysis, cleaning, and visualization practice notebooks.<br /><br />
+      <code>Python</code> <code>Pandas</code> <code>Matplotlib</code>
+    </td>
+  </tr>
 </table>
 
-### Open-Source Vibecoded Projects
+### Open-Source Apps (Vibe-Coded)
 
-I enjoy building projects through **vibecoding and AI-assisted development**. This is where I experiment with ideas, explore new possibilities, and create practical software with the help of modern AI tools.
+<sub>Practical software built with AI-assisted workflows to solve everyday problems I run into myself.</sub>
 
 <table>
-<tr>
-<td width="100%" valign="top">
-
-### UniTask
-
-An offline-first Android application designed to help university students organize their academic activities.
-
-UniTask brings together task management, assignment deadlines, class timetables, courses, reminders, and study groups in one application.
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmad-maqsood/unitask)
-
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-
-### Skerry Island
-
-A modern, lightweight **Dynamic Island for Windows 10 and 11**.
-
-Brings notifications, music controls with synced lyrics, clipboard history, daily to-dos, focus timers, file staging, quick translation, and live PC health monitoring into one floating desktop interface.
-
-Built with **Tauri 2, React, TypeScript, and Rust**.
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmad-maqsood/skerry-island)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/ahmad-maqsood/skerry-island/main/src-tauri/icons/mark.svg" alt="Skerry logo" width="22" height="22" align="absmiddle" />
+      &nbsp;<strong><a href="https://github.com/ahmad-maqsood/skerry-island">Skerry</a></strong><br />
+      <img src="https://img.shields.io/github/v/release/ahmad-maqsood/skerry-island?style=flat-square&amp;label=release&amp;labelColor=161B22&amp;color=0F766E" alt="Skerry latest release" />
+      <img src="https://img.shields.io/github/stars/ahmad-maqsood/skerry-island?style=flat-square&amp;labelColor=161B22&amp;color=0F766E" alt="Skerry GitHub stars" /><br /><br />
+      Lightweight Dynamic Island for Windows 10 and 11 with media controls, synced lyrics, notifications, clipboard history, and system monitoring.<br /><br />
+      <sub>Built with:</sub> <code>Tauri 2</code> <code>Rust</code> <code>React</code> <code>TypeScript</code><br /><br />
+      <a href="https://github.com/ahmad-maqsood/skerry-island">Repository</a> · <a href="https://ahmad-maqsood.github.io/skerry-island/">Website</a> · <a href="https://github.com/ahmad-maqsood/skerry-island/releases/latest">Latest Release</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/ahmad-maqsood/unitask/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" alt="UniTask logo" width="22" height="22" align="absmiddle" />
+      &nbsp;<strong><a href="https://github.com/ahmad-maqsood/unitask">UniTask</a></strong><br />
+      <img src="https://img.shields.io/github/v/release/ahmad-maqsood/unitask?style=flat-square&amp;label=release&amp;labelColor=161B22&amp;color=0F766E" alt="UniTask latest release" />
+      <img src="https://img.shields.io/github/stars/ahmad-maqsood/unitask?style=flat-square&amp;labelColor=161B22&amp;color=0F766E" alt="UniTask GitHub stars" /><br /><br />
+      Offline-first Android app for university students to manage courses, deadlines, timetables, Markdown notes, and study groups.<br /><br />
+      <sub>Built with:</sub> <code>Kotlin</code> <code>Jetpack Compose</code> <code>Room</code> <code>Supabase</code><br /><br />
+      <a href="https://github.com/ahmad-maqsood/unitask">Repository</a> · <a href="https://ahmad-maqsood.github.io/unitask/">Website</a> · <a href="https://github.com/ahmad-maqsood/unitask/releases/latest">Latest Release</a>
+    </td>
+  </tr>
 </table>
 
-**More projects coming soon.**
+## Tech I Actually Use
 
----
+<table>
+  <tr>
+    <td width="150"><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-0F766E?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>ML &amp; Data</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-0F766E?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/OpenCV-0F766E?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/scikit--learn-0F766E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/NumPy-0F766E?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Pandas-0F766E?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Matplotlib-0F766E?style=flat-square" alt="Matplotlib" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/VS%20Code-0F766E?style=flat-square" alt="VS Code" />
+      <img src="https://img.shields.io/badge/JupyterLab-0F766E?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="JupyterLab" />
+      <img src="https://img.shields.io/badge/GitHub-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+    </td>
+  </tr>
+</table>
 
----
+## GitHub Stats
 
-## GitHub Activity
+<!-- Note: The stats cards below are rendered by the third-party github-readme-stats service. The top languages card excludes unitask and skerry-island so it reflects hand-written Python and notebook repositories. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmad-maqsood&amp;show_icons=true&amp;disable_animations=true&amp;border_radius=10&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=2dd4bf&amp;icon_color=2dd4bf&amp;text_color=c9d1d9&amp;ring_color=2dd4bf" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ahmad-maqsood&amp;show_icons=true&amp;disable_animations=true&amp;border_radius=10&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0f766e&amp;icon_color=0f766e&amp;text_color=24292f&amp;ring_color=0f766e" />
+    <img height="162" src="https://github-readme-stats.vercel.app/api?username=ahmad-maqsood&amp;show_icons=true&amp;disable_animations=true&amp;border_radius=10&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0f766e&amp;icon_color=0f766e&amp;text_color=24292f&amp;ring_color=0f766e" alt="Ahmad Maqsood GitHub stats card" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmad-maqsood&amp;layout=compact&amp;disable_animations=true&amp;border_radius=10&amp;exclude_repo=unitask%2Cskerry-island&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=2dd4bf&amp;text_color=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmad-maqsood&amp;layout=compact&amp;disable_animations=true&amp;border_radius=10&amp;exclude_repo=unitask%2Cskerry-island&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0f766e&amp;text_color=24292f" />
+    <img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmad-maqsood&amp;layout=compact&amp;disable_animations=true&amp;border_radius=10&amp;exclude_repo=unitask%2Cskerry-island&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;title_color=0f766e&amp;text_color=24292f" alt="Ahmad Maqsood top languages card" />
+  </picture>
+</p>
 
-<div align="center">
+## Contact
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahmad-maqsood&show_icons=true&hide=stars&hide_border=true&theme=transparent&rank_icon=percentile" alt="GitHub Activity Statistics" />
+Open to connecting with people working on ML, computer vision, or open-source tools.
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmad-maqsood&hide_border=true&theme=transparent" alt="GitHub Contribution Streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### Learning through building. Improving through experimentation.
-
-</div>
+<p>
+  <a href="https://www.linkedin.com/in/ahmad-maqsood2"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=flat-square&amp;labelColor=161B22" alt="Connect on LinkedIn" /></a>
+  <a href="https://github.com/ahmad-maqsood/ahmad-maqsood/issues"><img src="https://img.shields.io/badge/GitHub-Open%20an%20Issue-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="Open a GitHub Issue" /></a>
+</p>
