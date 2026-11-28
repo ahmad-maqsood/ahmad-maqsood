@@ -1,0 +1,214 @@
+{
+  "syncedAt": "2026-11-28T18:39:44.937Z",
+  "repos": {
+    "pytorch-pet-breed-classifier": {
+      "name": "pytorch-pet-breed-classifier",
+      "description": "Transfer learning for pet breed classification with PyTorch, from training to deployment.",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ahmad-maqsood/pytorch-pet-breed-classifier",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-09-19T03:32:52Z",
+      "pushedAt": "2026-09-23T06:58:53Z",
+      "latestRelease": null
+    },
+    "real-estate-price-predictor": {
+      "name": "real-estate-price-predictor",
+      "description": "Classical machine learning project using NumPy, Pandas, Matplotlib, and scikit-learn.",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ahmad-maqsood/real-estate-price-predictor",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "defaultBranch": "main",
+      "createdAt": "2026-03-25T08:43:59Z",
+      "pushedAt": "2026-04-04T04:40:29Z",
+      "latestRelease": null
+    },
+    "classical-ml-projects": {
+      "name": "classical-ml-projects",
+      "description": "Classical machine learning project using NumPy, Pandas, Matplotlib, and scikit-learn.",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ahmad-maqsood/classical-ml-projects",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "defaultBranch": "main",
+      "createdAt": "2026-03-29T01:23:09Z",
+      "pushedAt": "2026-04-04T12:47:10Z",
+      "latestRelease": null
+    },
+    "python-data-analysis-labs": {
+      "name": "python-data-analysis-labs",
+      "description": "Hands-on data analysis projects built with Python, NumPy, Pandas, and Matplotlib. Focused on practical learning, data exploration, and visualization.",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ahmad-maqsood/python-data-analysis-labs",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "defaultBranch": "main",
+      "createdAt": "2026-02-24T14:55:52Z",
+      "pushedAt": "2026-03-15T08:59:43Z",
+      "latestRelease": null
+    },
+    "skerry-island": {
+      "name": "skerry-island",
+      "description": "A modern, lightweight Dynamic Island for Windows — bringing notifications, media controls, synced lyrics, clipboard history, productivity tools, and system monitoring into one elegant floating interface.",
+      "homepage": "https://ahmad-maqsood.github.io/skerry-island/",
+      "htmlUrl": "https://github.com/ahmad-maqsood/skerry-island",
+      "language": "TypeScript",
+      "topics": [
+        "clipboard",
+        "dynamic-island-windows",
+        "dynamicisland",
+        "lyrics",
+        "media-control",
+        "notifications",
+        "system-monitor",
+        "system-monitoring",
+        "todo",
+        "translation",
+        "windows-10",
+        "windows-11"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "license": "GPL-3.0",
+      "defaultBranch": "main",
+      "createdAt": "2026-11-21T10:22:06Z",
+      "pushedAt": "2026-11-28T18:35:43Z",
+      "latestRelease": {
+        "tagName": "v1.6.5",
+        "publishedAt": "2026-11-28T13:42:15Z",
+        "url": "https://github.com/ahmad-maqsood/skerry-island/releases/tag/v1.6.5"
+      }
+    },
+    "unitask": {
+      "name": "unitask",
+      "description": "Free, open-source Android app for university students. Manage courses, deadlines, timetables, Markdown notes, and a study timer offline—plus collaborate on tasks in study groups.",
+      "homepage": "https://ahmad-maqsood.github.io/unitask/",
+      "htmlUrl": "https://github.com/ahmad-maqsood/unitask",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "assignments",
+        "jetpack-compose",
+        "kotlin",
+        "offline-first",
+        "reminders-app",
+        "students",
+        "supabase",
+        "task-management",
+        "tasks",
+        "university"
+      ],
+      "stars": 14,
+      "forks": 0,
+      "license": "MIT",
+      "defaultBranch": "main",
+      "createdAt": "2026-10-22T07:40:19Z",
+      "pushedAt": "2026-11-28T15:54:11Z",
+      "latestRelease": {
+        "tagName": "v4.8.0",
+        "publishedAt": "2026-11-27T07:41:23Z",
+        "url": "https://github.com/ahmad-maqsood/unitask/releases/tag/v4.8.0"
+      }
+    }
+  },
+  "media": {
+    "pet-breed-predictions": {
+      "file": "media/pet-breed-predictions.webp",
+      "width": 1145,
+      "height": 1190,
+      "caption": "ResNet-50 predictions on the Oxford-IIIT Pet test set"
+    },
+    "pet-breed-dataset": {
+      "file": "media/pet-breed-dataset.webp",
+      "width": 890,
+      "height": 866,
+      "caption": "Sample images across the 37 pet breeds in the dataset"
+    },
+    "pet-breed-custom": {
+      "file": "media/pet-breed-custom.webp",
+      "width": 307,
+      "height": 410,
+      "caption": "Custom photo inference on a Bengal cat outside the dataset"
+    },
+    "real-estate-scatter": {
+      "file": "media/real-estate-scatter.webp",
+      "width": 848,
+      "height": 555,
+      "caption": "Log-transformed Area (Marla) vs Price scatter plot"
+    },
+    "real-estate-distribution": {
+      "file": "media/real-estate-distribution.webp",
+      "width": 1178,
+      "height": 470,
+      "caption": "Raw vs log-transformed Pakistan property price distribution"
+    },
+    "classical-ml-heatmap": {
+      "file": "media/classical-ml-heatmap.webp",
+      "width": 1200,
+      "height": 740,
+      "caption": "Feature correlation heatmap from the Telco customer churn notebook"
+    },
+    "classical-ml-stroke": {
+      "file": "media/classical-ml-stroke.webp",
+      "width": 1200,
+      "height": 749,
+      "caption": "Correlation heatmap from the stroke risk prediction notebook"
+    },
+    "data-labs-dashboard": {
+      "file": "media/data-labs-dashboard.webp",
+      "width": 1200,
+      "height": 891,
+      "caption": "Four-panel e-commerce order analysis dashboard in Matplotlib"
+    },
+    "skerry-music": {
+      "file": "media/skerry-music.webp",
+      "width": 1200,
+      "height": 675,
+      "caption": "Skerry Island music controls and synced lyrics on Windows"
+    },
+    "skerry-system": {
+      "file": "media/skerry-system.webp",
+      "width": 1200,
+      "height": 675,
+      "caption": "Skerry Island live system monitor view on Windows"
+    },
+    "skerry-themes": {
+      "file": "media/skerry-themes.webp",
+      "width": 1200,
+      "height": 675,
+      "caption": "Skerry Island glass and dark surface theme options"
+    },
+    "unitask-deadlines": {
+      "file": "media/unitask-deadlines.webp",
+      "width": 900,
+      "height": 1600,
+      "caption": "UniTask coursework deadlines screen on Android"
+    },
+    "unitask-timetable": {
+      "file": "media/unitask-timetable.webp",
+      "width": 900,
+      "height": 1600,
+      "caption": "UniTask weekly timetable and next-class view on Android"
+    },
+    "unitask-progress": {
+      "file": "media/unitask-progress.webp",
+      "width": 900,
+      "height": 1600,
+      "caption": "UniTask weekly study progress and course tracking on Android"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#090B10"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <!-- Computer vision corner reticle brackets -->
+  <path d="M13 21V15C13 13.895 13.895 13 15 13H21" stroke="#2DD4BF" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M43 13H49C50.105 13 51 13.895 51 15V21" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M13 43V49C13 50.105 13.895 51 15 51H21" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M51 43V49C51 50.105 50.105 51 49 51H43" stroke="#2DD4BF" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Monogram A -->
+  <path d="M23.5 43L32 21L40.5 43" stroke="#F4F5F8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.5 36H37.5" stroke="#2DD4BF" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

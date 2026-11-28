@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Ahmad Maqsood | Computer Vision and Machine Learning</title>
+    <meta
+      name="description"
+      content="Portfolio of Ahmad Maqsood, Software Engineering student at the University of Agriculture, Faisalabad. Focused on computer vision, deep learning with PyTorch, and Python."
+    />
+    <meta name="author" content="Ahmad Maqsood" />
+    <meta name="theme-color" content="#090B10" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)" />
+
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="canonical" href="__SITE_URL__" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ahmad Maqsood" />
+    <meta property="og:url" content="__SITE_URL__" />
+    <meta property="og:title" content="Ahmad Maqsood | Computer Vision and Machine Learning" />
+    <meta
+      property="og:description"
+      content="Software Engineering student focusing on computer vision, deep learning with PyTorch, and Python data projects."
+    />
+    <meta property="og:image" content="__SITE_URL__og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ahmad Maqsood portfolio covering computer vision, machine learning, and Python" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ahmad Maqsood | Computer Vision and Machine Learning" />
+    <meta
+      name="twitter:description"
+      content="Software Engineering student focusing on computer vision, deep learning with PyTorch, and Python data projects."
+    />
+    <meta name="twitter:image" content="__SITE_URL__og-image.png" />
+
+    <!-- Fonts: Bricolage Grotesque, DM Sans, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash: dark mode by default unless user chose light -->
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem('am-portfolio-theme');
+          var isDark = saved ? saved === 'dark' : true;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ahmad Maqsood",
+        "url": "__SITE_URL__",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Agriculture, Faisalabad"
+        },
+        "sameAs": [
+          "https://github.com/ahmad-maqsood",
+          "https://linkedin.com/in/ahmad-maqsood2",
+          "https://instagram.com/ahmad__maqsood"
+        ],
+        "knowsAbout": [
+          "Computer Vision",
+          "Deep Learning",
+          "Machine Learning",
+          "Python",
+          "PyTorch",
+          "OpenCV",
+          "scikit-learn"
+        ]
+      }
+    </script>
+  </head>
+  <body class="antialiased selection:bg-teal-500/25 selection:text-teal-950 dark:selection:text-teal-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

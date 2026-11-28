@@ -1,0 +1,6 @@
+{
+  "name": "Ahmad Maqsood Portfolio",
+  "description": "Personal portfolio website for Ahmad Maqsood covering computer vision, machine learning with PyTorch, and Python projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
