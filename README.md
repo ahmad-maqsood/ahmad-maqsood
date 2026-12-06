@@ -6,10 +6,6 @@ I also build small desktop and mobile apps for problems I run into myself. Those
 
 [Portfolio](https://ahmad-maqsood.github.io/ahmad-maqsood/) · [LinkedIn](https://www.linkedin.com/in/ahmad-maqsood2) · [Email](mailto:ahmad.maqsood3516@gmail.com)
 
-<p align="center">
-  <img src="website/public/media/skerry-system.webp" alt="Skerry, the Dynamic Island for Windows, showing the system monitor with volume and brightness sliders, CPU and memory" width="720" />
-</p>
-
 ## Machine learning
 
 | Project | Details |
