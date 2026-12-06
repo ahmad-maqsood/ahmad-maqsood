@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { ChevronDown, Moon, Sun, X } from 'lucide-react';
-import { NAV_SECTIONS, SITE_META } from '../data/portfolio';
+import { ChevronDown, Mail, Moon, Sun, X } from 'lucide-react';
+import { CONTACT_LINKS, NAV_SECTIONS, SITE_META } from '../data/portfolio';
+
+const EMAIL_LINK = CONTACT_LINKS.find((link) => link.id === 'email');
 
 interface FloatingNavProps {
   activeSection: string;
@@ -98,6 +100,19 @@ export function FloatingNav({ activeSection, theme, onToggleTheme }: FloatingNav
                 />
               )}
             </button>
+
+            {/* Email, pinned so it is one tap away from any section */}
+            {EMAIL_LINK && (
+              <a
+                href={EMAIL_LINK.href}
+                onClick={handleLinkClick}
+                aria-label={`Email ${EMAIL_LINK.handle}`}
+                title={EMAIL_LINK.handle}
+                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[var(--text-secondary)] transition-colors hover:bg-black/5 hover:text-[var(--text-primary)] dark:hover:bg-white/8"
+              >
+                <Mail className="h-[18px] w-[18px]" aria-hidden="true" />
+              </a>
+            )}
 
             <span aria-hidden="true" className="h-4 w-px shrink-0 bg-[var(--border-subtle)]" />
 
