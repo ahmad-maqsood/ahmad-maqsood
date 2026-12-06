@@ -1,8 +1,8 @@
 # Ahmad Maqsood
 
-BS Software Engineering student at the University of Agriculture, Faisalabad (UAF), Pakistan. I work on machine learning, mostly computer vision, and I am learning deep learning with PyTorch. All of it runs on CPU for now. My ML code is Python, written in VS Code and JupyterLab.
+BS Software Engineering student at the University of Agriculture, Faisalabad (UAF), Pakistan. I work on machine learning, mostly computer vision, and I am learning deep learning with PyTorch. My ML code is Python, written in VS Code and JupyterLab.
 
-I also build small desktop and mobile apps for problems I run into myself.
+I also love to vibe code apps and build small desktop and mobile apps for problems I run into myself.
 
 [Portfolio](https://ahmad-maqsood.github.io/ahmad-maqsood/) · [LinkedIn](https://www.linkedin.com/in/ahmad-maqsood2) · [Email](mailto:ahmad.maqsood3516@gmail.com)
 
