@@ -2,7 +2,7 @@
 
 BS Software Engineering student at the University of Agriculture, Faisalabad (UAF), Pakistan. I work on machine learning, mostly computer vision, and I am learning deep learning with PyTorch. All of it runs on CPU for now. My ML code is Python, written in VS Code and JupyterLab.
 
-I also build small desktop and mobile apps for problems I run into myself. Those are built with AI-assisted workflows, and I say so on each project page.
+I also build small desktop and mobile apps for problems I run into myself.
 
 [Portfolio](https://ahmad-maqsood.github.io/ahmad-maqsood/) · [LinkedIn](https://www.linkedin.com/in/ahmad-maqsood2) · [Email](mailto:ahmad.maqsood3516@gmail.com)
 
@@ -16,6 +16,8 @@ I also build small desktop and mobile apps for problems I run into myself. Those
 | [Python Data Analysis Labs](https://github.com/ahmad-maqsood/python-data-analysis-labs) | Practice notebooks on exploratory analysis, cleaning and visualization. Pandas, Matplotlib. |
 
 ## Apps
+
+Both apps are vibe-coded: built with AI-assisted workflows.
 
 **[Skerry](https://github.com/ahmad-maqsood/skerry-island)** is a Dynamic Island for Windows 10 and 11. It has media controls with synced lyrics, notifications, clipboard history, a system monitor and a Controls tab for Wi-Fi, Bluetooth, volume and brightness. Tauri 2, Rust, React and TypeScript. [Website](https://ahmad-maqsood.github.io/skerry-island/) · [Latest release](https://github.com/ahmad-maqsood/skerry-island/releases/latest)
 
