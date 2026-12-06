@@ -6,14 +6,18 @@ I also build small desktop and mobile apps for problems I run into myself. Those
 
 [Portfolio](https://ahmad-maqsood.github.io/ahmad-maqsood/) · [LinkedIn](https://www.linkedin.com/in/ahmad-maqsood2) · [Email](mailto:ahmad.maqsood3516@gmail.com)
 
+<p align="center">
+  <img src="website/public/media/skerry-system.webp" alt="Skerry, the Dynamic Island for Windows, showing the system monitor with volume and brightness sliders, CPU and memory" width="720" />
+</p>
+
 ## Machine learning
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [PyTorch Pet Breed Classifier](https://github.com/ahmad-maqsood/pytorch-pet-breed-classifier) ([demo](https://pytorch-pet-breed-classifier.streamlit.app/)) | Transfer learning on the 37 breeds of the Oxford-IIIT Pet Dataset. Pretrained vision models compared, ResNet-50 fine-tuned to 90.77% test accuracy and served as a Streamlit app. | PyTorch, torchvision, TensorBoard, Streamlit |
-| [Real Estate Price Predictor](https://github.com/ahmad-maqsood/real-estate-price-predictor) | Regression pipeline for Pakistani property prices, trained on about 85k cleaned listings. | scikit-learn, Pandas, NumPy |
-| [Classical ML Projects](https://github.com/ahmad-maqsood/classical-ml-projects) | Notebooks on customer churn, hotel reservations and stroke prediction. | scikit-learn, Matplotlib, Seaborn |
-| [Python Data Analysis Labs](https://github.com/ahmad-maqsood/python-data-analysis-labs) | Practice notebooks on exploratory analysis, cleaning and visualization. | Pandas, Matplotlib |
+| Project | Details |
+| --- | --- |
+| [PyTorch Pet Breed Classifier](https://github.com/ahmad-maqsood/pytorch-pet-breed-classifier) | Transfer learning on the 37 breeds of the Oxford-IIIT Pet Dataset. Pretrained vision models compared, ResNet-50 fine-tuned to 90.77% test accuracy and served as a Streamlit app ([live demo](https://pytorch-pet-breed-classifier.streamlit.app/)). PyTorch, torchvision, TensorBoard. |
+| [Real Estate Price Predictor](https://github.com/ahmad-maqsood/real-estate-price-predictor) | Regression pipeline for Pakistani property prices, trained on about 85k cleaned listings. scikit-learn, Pandas. |
+| [Classical ML Projects](https://github.com/ahmad-maqsood/classical-ml-projects) | Notebooks on customer churn, hotel reservations and stroke prediction. scikit-learn, Seaborn. |
+| [Python Data Analysis Labs](https://github.com/ahmad-maqsood/python-data-analysis-labs) | Practice notebooks on exploratory analysis, cleaning and visualization. Pandas, Matplotlib. |
 
 ## Apps
 
