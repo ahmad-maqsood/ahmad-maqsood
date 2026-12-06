@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { ArrowDown, ArrowUpRight, Github, Instagram, Linkedin } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
 import {
   ABOUT_SECTION,
   CONTACT_LINKS,
@@ -202,10 +202,10 @@ export default function App() {
     []
   );
 
-  const contactIcon = (id: 'github' | 'linkedin' | 'instagram') => {
+  const contactIcon = (id: 'github' | 'linkedin' | 'email') => {
     if (id === 'github') return <Github className="h-5 w-5" aria-hidden="true" />;
     if (id === 'linkedin') return <Linkedin className="h-5 w-5" aria-hidden="true" />;
-    return <Instagram className="h-5 w-5" aria-hidden="true" />;
+    return <Mail className="h-5 w-5" aria-hidden="true" />;
   };
 
   return (
@@ -520,7 +520,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* 8. Contact (LinkedIn, GitHub, Instagram only; no email, phone, or form) */}
+        {/* 8. Contact (LinkedIn, GitHub, email; no phone or form) */}
         <section
           id={CONTACT_SECTION.id}
           aria-labelledby="contact-heading"
@@ -547,8 +547,7 @@ export default function App() {
                 <a
                   key={item.id}
                   href={item.href}
-                  target="_blank"
-                  rel="noreferrer"
+                  {...(item.id === 'email' ? {} : { target: '_blank', rel: 'noreferrer' })}
                   className="group surface-rim flex h-full min-w-0 flex-col rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--border-strong)] sm:p-6"
                 >
                   <div className="flex items-center justify-between">

@@ -71,8 +71,7 @@ export function Footer() {
                 <li key={item.id}>
                   <a
                     href={item.href}
-                    target="_blank"
-                    rel="noreferrer"
+                    {...(item.id === 'email' ? {} : { target: '_blank', rel: 'noreferrer' })}
                     className="group inline-flex min-h-10 items-center gap-1.5 text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                   >
                     <span>{item.label}</span>

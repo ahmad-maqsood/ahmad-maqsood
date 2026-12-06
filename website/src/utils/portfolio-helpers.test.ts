@@ -185,13 +185,13 @@ test('copy contains no em dashes, no banned buzzwords, and no Built-for footer t
   assert.equal(allCopy.includes('Built for ahmad-maqsood.github.io/ahmad-maqsood'), false, 'Footer must not include Built for line');
 });
 
-test('contact links include only GitHub, LinkedIn, and Instagram with no email or phone', () => {
+test('contact links include only GitHub, LinkedIn, and email with no phone', () => {
   assert.deepEqual(
     CONTACT_LINKS.map((l) => l.id).sort(),
-    ['github', 'instagram', 'linkedin']
+    ['email', 'github', 'linkedin']
   );
   for (const link of CONTACT_LINKS) {
-    assert.equal(link.href.startsWith('mailto:'), false);
     assert.equal(link.href.startsWith('tel:'), false);
+    assert.equal(link.id === 'email', link.href.startsWith('mailto:'));
   }
 });

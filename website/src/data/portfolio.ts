@@ -56,7 +56,7 @@ export interface SkillGroup {
 }
 
 export interface ContactLink {
-  id: 'linkedin' | 'github' | 'instagram';
+  id: 'linkedin' | 'github' | 'email';
   label: string;
   handle: string;
   href: string;
@@ -545,7 +545,7 @@ export const CONTACT_SECTION = {
   kicker: 'Connect',
   heading: 'Find me online',
   intro:
-    'If you are working on computer vision, machine learning, or open-source software, feel free to connect on any of the profiles below.',
+    'If you are working on computer vision, machine learning, or open-source software, feel free to connect on a profile below or send me an email.',
 };
 
 export const CONTACT_LINKS: ContactLink[] = [
@@ -564,11 +564,11 @@ export const CONTACT_LINKS: ContactLink[] = [
     note: 'Academic updates and professional connections',
   },
   {
-    id: 'instagram',
-    label: 'Instagram',
-    handle: '@ahmad__maqsood',
-    href: 'https://instagram.com/ahmad__maqsood',
-    note: 'Personal profile and day-to-day updates',
+    id: 'email',
+    label: 'Email',
+    handle: 'ahmad.maqsood3516@gmail.com',
+    href: 'mailto:ahmad.maqsood3516@gmail.com',
+    note: 'The best way to reach me directly',
   },
 ];
 
