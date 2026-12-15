@@ -1,16 +1,24 @@
-## Hi there 👋
+# Ahmad Maqsood
 
-<!--
-**ahmad-maqsood/ahmad-maqsood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Software Engineering student at the University of Agriculture, Faisalabad (UAF), Pakistan. I work on machine learning, mostly computer vision, and I am learning deep learning with PyTorch. My ML code is Python, written in VS Code and JupyterLab.
 
-Here are some ideas to get you started:
+I also love to vibe code apps and build small desktop and mobile apps for problems I run into myself.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://ahmad-maqsood.github.io/ahmad-maqsood/) · [LinkedIn](https://www.linkedin.com/in/ahmad-maqsood2) · [Email](mailto:ahmad.maqsood3516@gmail.com)
+
+## Machine learning
+
+| Project | Details |
+| --- | --- |
+| [PyTorch Pet Breed Classifier](https://github.com/ahmad-maqsood/pytorch-pet-breed-classifier) | Transfer learning on the 37 breeds of the Oxford-IIIT Pet Dataset. Pretrained vision models compared, ResNet-50 fine-tuned to 90.77% test accuracy and served as a Streamlit app ([live demo](https://pytorch-pet-breed-classifier.streamlit.app/)). PyTorch, torchvision, TensorBoard. |
+| [Real Estate Price Predictor](https://github.com/ahmad-maqsood/real-estate-price-predictor) | Regression pipeline for Pakistani property prices, trained on about 85k cleaned listings. scikit-learn, Pandas. |
+| [Classical ML Projects](https://github.com/ahmad-maqsood/classical-ml-projects) | Notebooks on customer churn, hotel reservations and stroke prediction. scikit-learn, Seaborn. |
+| [Python Data Analysis Labs](https://github.com/ahmad-maqsood/python-data-analysis-labs) | Practice notebooks on exploratory analysis, cleaning and visualization. Pandas, Matplotlib. |
+
+## Apps
+
+Both apps are vibe-coded: built with AI-assisted workflows.
+
+**[Skerry](https://github.com/ahmad-maqsood/skerry-island)** is a Dynamic Island for Windows 10 and 11. It has media controls with synced lyrics, notifications, clipboard history, a system monitor and a Controls tab for Wi-Fi, Bluetooth, volume and brightness. Tauri 2, Rust, React and TypeScript. [Website](https://ahmad-maqsood.github.io/skerry-island/) · [Latest release](https://github.com/ahmad-maqsood/skerry-island/releases/latest)
+
+**[UniTask](https://github.com/ahmad-maqsood/unitask)** is an offline-first Android app for university students: courses, deadlines, timetables, Markdown notes and study groups. Kotlin, Jetpack Compose, Room and Supabase. [Website](https://ahmad-maqsood.github.io/unitask/) · [Latest release](https://github.com/ahmad-maqsood/unitask/releases/latest)
