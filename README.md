@@ -4,7 +4,7 @@ BS Software Engineering student at the University of Agriculture, Faisalabad (UA
 
 I also love to vibe code apps and build small desktop and mobile apps for problems I run into myself.
 
-[Portfolio](https://ahmad-maqsood.github.io/ahmad-maqsood/) · [LinkedIn](https://www.linkedin.com/in/ahmad-maqsood2) · [Email](mailto:ahmad.maqsood3516@gmail.com)
+[Portfolio](https://ahmad-maqsood.github.io/ahmad-maqsood/) · [LinkedIn](https://www.linkedin.com/in/ahmad-maqsood1) · [Email](mailto:ahmad.maqsood3516@gmail.com)
 
 ## Machine learning
 
